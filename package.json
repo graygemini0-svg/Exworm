@@ -1,0 +1,25 @@
+{
+  "name": "ai-daytrader-pro",
+  "version": "1.0.0",
+  "description": "AI-powered day trading bot with advanced signal generation, risk management, and backtesting",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "trade": "node src/index.js --mode=live",
+    "paper": "node src/index.js --mode=paper",
+    "backtest": "node src/backtest.js",
+    "dashboard": "node src/dashboard.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "technicalindicators": "^3.1.0",
+    "ws": "^8.14.2"
+  },
+  "keywords": ["trading", "ai", "stocks", "day-trading", "bot"],
+  "author": "AI DayTrader Pro",
+  "license": "MIT"
+}
